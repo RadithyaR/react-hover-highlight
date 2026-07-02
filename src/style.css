@@ -1,0 +1,9 @@
+.hh-word {
+  display: inline-block;
+
+  cursor: pointer;
+
+  padding: 2px 5px;
+
+  border-radius: 5px;
+}

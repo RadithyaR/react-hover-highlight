@@ -1,0 +1,33 @@
+{
+  "name": "react-hover-highlight",
+  "version": "1.0.0",
+  "description": "Beautiful animated hover highlighted word for React.",
+  "author": "DiditRomero",
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "hover",
+    "highlight",
+    "animation",
+    "text"
+  ],
+  "homepage": "https://github.com/username/react-hover-highlight",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/react-hover-highlight.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/react-hover-highlight/issues"
+  },
+  "main": "./dist/react-hover-highlight.umd.cjs",
+  "module": "./dist/react-hover-highlight.js",
+  "files": [
+    "dist"
+  ],
+  "peerDependencies": {
+    "react": "^18 || ^19"
+  },
+  "scripts": {
+    "build": "vite build"
+  }
+}
