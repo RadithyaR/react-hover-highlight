@@ -11,13 +11,13 @@
     "animation",
     "text"
   ],
-  "homepage": "https://github.com/username/react-hover-highlight",
+  "homepage": "https://github.com/RadithyaR/react-hover-highlight",
   "repository": {
     "type": "git",
-    "url": "https://github.com/username/react-hover-highlight.git"
+    "url": "https://github.com/RadithyaR/react-hover-highlight.git"
   },
   "bugs": {
-    "url": "https://github.com/username/react-hover-highlight/issues"
+    "url": "https://github.com/RadithyaR/react-hover-highlight/issues"
   },
   "main": "./dist/react-hover-highlight.umd.cjs",
   "module": "./dist/react-hover-highlight.js",
